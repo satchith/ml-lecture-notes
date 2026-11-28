@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these programs, data files or notebooks, please cite them as below."
+title: "Introduction to Machine Learning for the Physical Sciences: programs, data and notebooks"
+abstract: >-
+  Python programs, data and Jupyter notebooks that accompany the lecture notes
+  "Introduction to Machine Learning for the Physical Sciences". They reproduce every
+  figure and worked example of the notes and run in Google Colab without installation.
+authors:
+  - given-names: Satchith
+    family-names: PS
+    orcid: "https://orcid.org/0009-0002-5865-2661"
+type: software
+repository-code: "https://github.com/satchith/ml-lecture-notes"
+license: MIT
+version: "1.0"
+date-released: "2026-11-28"
+keywords:
+  - machine learning
+  - physics
+  - computational physics
+  - lecture notes
+  - Python
+  - Jupyter

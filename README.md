@@ -40,3 +40,26 @@ Run the programs from the top folder of the repository, so that the paths to
   https://doi.org/10.24432/C5859H, licensed CC BY 4.0. Converted to kilograms and km per litre.
 - `data/penguins.csv` - Palmer penguins data (K. B. Gorman, T. D. Williams and W. R. Fraser, 2014;
   A. M. Horst, A. P. Hill and K. B. Gorman, 2022, palmerpenguins R package), licensed CC0.
+
+## How to cite
+
+If you use these programs, data files or notebooks, please cite them. The
+**Cite this repository** button in the sidebar gives the reference in APA and BibTeX
+formats. In BibTeX:
+
+```bibtex
+@software{PS_ML_Physical_Sciences_2026,
+  author  = {PS, Satchith},
+  title   = {Introduction to Machine Learning for the Physical Sciences:
+             programs, data and notebooks},
+  year    = {2026},
+  version = {1.0},
+  url     = {https://github.com/satchith/ml-lecture-notes},
+  license = {MIT}
+}
+```
+
+## Licence
+
+The programs and notebooks are released under the MIT License (see `LICENSE`). The
+data sets keep their own licences, listed under Data above.
